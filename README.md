@@ -8,10 +8,15 @@
 </p> -->
 </p>
 <hr style="height:4px;border:none;background-color:#444;">
+
+
+
+
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 </p>
 <hr style="height:4px;border:none;background-color:#444;">
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=00E0E5&random=false&width=435&lines=%F0%9F%92%A1+Innovate.;%E2%9C%A8+Inspire.;%F0%9F%94%A5+Ignite." alt="Typing SVG" /></a>
 ## 📌 About Me
 - Hi, I’m a recent Industrial Engineering graduate from the University of Pretoria with a passion for solving real-world problems using data. My interest in data analytics grew during my studies, and I’ve since committed to a hands-on, project-based learning approach to build practical, job-ready skills through guided projects.
 - I believe the best way to learn is by doing, not just watching tutorials or memorising concepts, but actively applying them to real challenges. That’s why I’ve created this GitHub to showcase a growing collection of projects that reflect my learning journey, from data cleaning and SQL analytics to building insightful dashboards and exploring business questions.
